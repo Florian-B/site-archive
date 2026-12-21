@@ -1,0 +1,55 @@
+<!DOCTYPE HTML>
+<html>
+	<head>
+		<meta charset="utf-8"/>
+		<title>Florian Bogey</title>
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no"/>
+		<link rel="icon" href="favicon.ico" />
+
+		<link rel="stylesheet" href="assets/css/main.css"/>
+		<noscript>
+			<link rel="stylesheet" href="assets/css/noscript.css"/>
+		</noscript>
+	</head>
+	<body class="is-preload">
+		<div id="wrapper">
+			<section id="main">
+				<header>
+					<span class="avatar"><img src="images/avatar.jpg" alt=""/></span>
+					<h1>Florian Bogey</h1>
+					<p>Lead Développeur PHP/Symfony</p>
+				</header>
+
+				<footer>
+					<ul class="icons">
+						<li><a href="https://www.linkedin.com/in/florian-bogey-96371710b" target="_blank" class="icon brands fa-linkedin-in">Linkedin</a></li>
+						<li><a href="http://www.blog.florian-bogey.fr" target="_blank" class="icon brands fa-wordpress">Blog</a></li>
+						<li><a href="https://twitter.com/Florian_FB" target="_blank" class="icon brands fa-twitter">Twitter</a></li>
+					</ul>
+				</footer>
+			</section>
+
+			<footer id="footer"></footer>
+		</div>
+
+		<script>
+			if ('addEventListener' in window) {
+				window.addEventListener('load', function () {
+					document.body.className = document.body.className.replace(/\bis-preload\b/, '');
+				});
+				document.body.className += (navigator.userAgent.match(/(MSIE|rv:11\.0)/) ? ' is-ie' : '');
+			}
+		</script>
+
+		<!-- Global site tag (gtag.js) - Google Analytics -->
+		<script async src="https://www.googletagmanager.com/gtag/js?id=UA-404517-3"></script>
+		<script>
+			window.dataLayer = window.dataLayer || [];
+			function gtag(){dataLayer.push(arguments);}
+			gtag('js', new Date());
+
+			gtag('config', 'UA-404517-3');
+		</script>
+
+	</body>
+</html>
